@@ -7,4 +7,5 @@ Curso introdutório sobre a linguagem Python da plataforma DIO
 <strong> Conceitos aprendidos
  - Variaveis e seus tipos
  - Operadores aritméticos
+ - Operadores de comparação
    
