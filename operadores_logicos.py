@@ -5,7 +5,7 @@ print(True or True)
 
 saldo = 1000 
 
-saque - 250
+saque = 250
 
 limite = 200 
 
