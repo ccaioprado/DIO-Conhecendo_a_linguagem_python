@@ -8,4 +8,5 @@ Curso introdutório sobre a linguagem Python da plataforma DIO
  - Variaveis e seus tipos
  - Operadores aritméticos
  - Operadores de comparação
+ - Operadores lógicos
    
