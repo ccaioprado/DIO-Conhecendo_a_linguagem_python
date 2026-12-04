@@ -7,4 +7,6 @@ Curso introdutório sobre a linguagem Python da plataforma DIO
 <strong> Conceitos aprendidos
  - Variaveis e seus tipos
  - Operadores (aritméticos, de comparação, lógicos, de identidade e de associação)
+ - Identação
+ - Estruturas condicionais e de repetição
    
